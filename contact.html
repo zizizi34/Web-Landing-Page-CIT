@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hubungi tim Alexco untuk pertanyaan produk dan layanan.">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Kontak — Alexco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="island-nav">
+  <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+  <div class="island-shell">
+    <a class="brand-mark" href="index.html" aria-label="Beranda Alexco">
+      <svg class="brand-logo" viewBox="0 0 124 36" role="img" aria-label="Alexco"><path d="M5 25c5-1 8-5 9-12 5 5 5 11 1 16-4 4-9 3-10-4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 28c2-4 4-7 7-10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="22" y="27" fill="currentColor">Alexco</text></svg>
+    </a>
+    <nav class="desktop-links" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a><a href="products.html">Produk</a><a href="about.html">Tentang Kami</a><a href="contact.html">Kontak</a><a href="faq.html">FAQ</a>
+    </nav>
+    <div class="desktop-actions">
+      <a class="nav-icon" href="contact.html" aria-label="Hubungi Alexco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.5-4 3.4-6 7.5-6s7 2 7.5 6"/></svg></a>
+    </div>
+    <div class="mobile-actions"><label class="menu-toggle" for="nav-toggle" aria-label="Buka atau tutup menu navigasi"><span></span><span></span></label></div>
+    <div class="mobile-panel"><div class="mobile-panel-inner"><nav class="mobile-links" aria-label="Navigasi seluler">
+      <a href="index.html">Beranda</a><a href="products.html">Produk</a><a href="about.html">Tentang Kami</a><a href="contact.html">Kontak</a><a href="faq.html">FAQ</a>
+    </nav><a class="mobile-account" href="contact.html">Hubungi Alexco ↗</a></div></div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero compact-hero"><div class="container"><span class="section-kicker">Kami siap membantu</span><h1 class="page-title">Mari mulai<br><em>percakapan.</em></h1><p class="page-lead">Ada pertanyaan tentang produk, pesanan, atau kerja sama? Hubungi tim Alexco melalui informasi di bawah ini.</p></div></section>
+<section class="section-pad contact-section"><div class="container contact-grid">
+  <div class="contact-details">
+    <span class="section-kicker">Informasi kontak</span><h2 class="section-title">Kami senang<br>mendengar darimu.</h2>
+    <div class="contact-item"><span>Email</span><a href="mailto:hello@alexco.com">hello@alexco.com</a></div>
+    <div class="contact-item"><span>Telepon</span><a href="tel:+15035550194">+1 (503) 555-0194</a></div>
+    <div class="contact-item"><span>Lokasi</span><p>Portland, Oregon, USA</p></div>
+    <div class="contact-item"><span>Jam layanan</span><p>Senin–Jumat, 09.00–17.00</p></div>
+  </div>
+  <form class="contact-form" id="contact-form">
+    <h2>Kirim pesan</h2><p class="form-intro">Lengkapi formulir ini. Aplikasi email akan terbuka untuk mengirim pesanmu.</p>
+    <label for="name">Nama lengkap</label><input id="name" name="name" type="text" placeholder="Nama kamu" required>
+    <label for="email">Alamat email</label><input id="email" name="email" type="email" placeholder="nama@email.com" required>
+    <label for="topic">Topik</label><select id="topic" name="topic" required><option value="">Pilih topik</option><option>Pertanyaan produk</option><option>Status pesanan</option><option>Kerja sama</option><option>Lainnya</option></select>
+    <label for="message">Pesan</label><textarea id="message" name="message" rows="5" placeholder="Tuliskan pesanmu di sini..." required></textarea>
+    <button class="button button-primary" type="submit">Kirim pesan ↗</button>
+    <p class="form-note" id="form-note" role="status">Formulir ini menggunakan aplikasi email perangkatmu; belum terhubung ke backend.</p>
+  </form>
+</div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-brand"><a class="brand-mark" href="index.html"><span class="footer-wordmark">Alexco</span></a>
+      <p>Furnitur modern, dirancang dengan mempertimbangkan alam.</p>
+    </div>
+    <div class="footer-column"><h2>Jelajahi</h2><a href="index.html">Beranda</a><a href="products.html">Produk</a><a href="about.html">Tentang Kami</a></div>
+    <div class="footer-column"><h2>Bantuan</h2><a href="contact.html">Kontak</a><a href="faq.html">Pertanyaan Umum</a></div>
+    <div class="footer-column"><h2>Hubungi Kami</h2><a href="mailto:hello@alexco.com">hello@alexco.com</a><a href="tel:+15035550194">+1 (503) 555-0194</a><p>Portland, Oregon, USA</p></div>
+  </div>
+  <div class="container footer-bottom"><p>© 2026 Alexco. Hak cipta dilindungi.</p><a href="index.html">Untuk rumah yang lebih bermakna.</a></div>
+</footer>
+
+</body></html>
